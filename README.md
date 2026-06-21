@@ -6,11 +6,11 @@ Instructions
 Implement a template Max Heap with the following functionality:
 
 Add an item to the heap
-push function
-+= operator
+- push function
+- += operator
 Remove an item from the heap
-pop function
+- pop function
 Get the size of the heap
-size function
+- size function
 Check whether or not the heap is empty
-empty function
+- empty function
